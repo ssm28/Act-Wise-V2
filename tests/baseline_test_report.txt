@@ -1,0 +1,62 @@
+Evaluated 57 questions (0 skipped: no expected section)
+
+  [        rank 9]  If a company is engaging in unfair trade practices that harm consumers as a clas
+  [        rank 1]  Who makes up the Central Consumer Protection Authority, and where is its headqua
+  [        rank 7]  Which regulatory body is established by the Central Government to handle false o
+  [        rank 1]  What is the maximum time limit for the District Commission to decide a consumer 
+  [        rank 3]  I filed a case because my new smart TV keeps short-circuiting, but the company c
+  [        rank 4]  Does the District Commission have the legal power to summon a witness or force a
+  [        rank 7]  What is the minimum monetary value of goods or services involved for a consumer 
+  [        rank 3]  A group of us are suing a real estate developer for a delayed housing project, a
+  [ NOT in top 10]  What happens if a bench of the National Commission is equally divided in their o
+  [ NOT in top 10]  If a consumer wants to know the exact fee and the acceptable electronic format f
+  [ NOT in top 10]  I noticed that online shopping sites have to follow certain strict rules nowaday
+  [ NOT in top 10]  I just bought a packet of turmeric powder from a local shop and realized it was 
+  [ NOT in top 10]  My uncle passed away after consuming counterfeit, adulterated cooking oil. The p
+  [        rank 3]  The courier guy tried to deliver the consumer court notice to the shop owner who
+  [        rank 1]  I need to send a legal notice to a massive online shopping app for a refund. Can
+  [        rank 5]  A famous celebrity endorsed a weight loss supplement on Instagram that turned ou
+  [        rank 4]  Can a newspaper or magazine be penalized for printing a scam advertisement if ru
+  [        rank 1]  What factors does the Central Authority consider when deciding how large of a fi
+  [ NOT in top 10]  The consumer court ordered a laptop company to refund my money two months ago, b
+  [ NOT in top 10]  The builder refused to follow the State Commission's compensation order, and now
+  [        rank 2]  The company's lawyer keeps asking for new hearing dates to drag out my case. Doe
+  [ NOT in top 10]  The consumer court suggested I resolve my builder dispute through a mediator, bu
+  [ NOT in top 10]  The medical shop near my house charged me ₹150 for a syrup when the MRP printed 
+  [        rank 2]  A local hardware store is selling cheap, imported water heaters that don't meet 
+  [ NOT in top 10]  I gave my laptop to a college student I hired just for the weekend to help out a
+  [ NOT in top 10]  Three guys robbed my neighbor. One actually went inside and took the jewelry, wh
+  [        rank 3]  My brother was given a fine of ₹10,000 and sentenced to 4 months in jail because
+  [ NOT in top 10]  My uncle passed away last month. Four years ago, a criminal court ordered him to
+  [ NOT in top 10]  My 10-year-old son had a life-threatening tumor. The surgeon warned me that the 
+  [ NOT in top 10]  I am the legal guardian of my adult brother who is of severely unsound mind. Las
+  [ NOT in top 10]  I offered a guy ₹50,000 to burn down my competitor's shop. He took the money but
+  [ NOT in top 10]  My manager asked me to take a laptop from our office and drop it off at his hous
+  [       rank 10]  A cyber-police officer found out a local gang was planning to rob a bank. To hel
+  [ NOT in top 10]  A prison guard overheard two inmates plotting to murder another prisoner. Becaus
+  [        rank 1]  My husband disappeared 8 years ago and the police never found him, so I assumed 
+  [        rank 6]  I just discovered that the man I married two years ago actually had a wife and k
+  [        rank 2]  A family court officially declared my first marriage void last month. My ex is s
+  [        rank 1]  During an argument, a man punched his neighbor in the stomach. He had no idea hi
+  [        rank 2]  A guy found his business partner stealing from him and lost his temper. In a sud
+  [        rank 1]  Two drivers got into a minor car crash and immediately started a spontaneous, an
+  [        rank 2]  A 25-year-old professional stuntman fully consented and signed waivers to perfor
+  [ NOT in top 10]  My crazy ex locked me in a remote cabin and refused to let me leave for almost t
+  [ NOT in top 10]  A gang kidnapped my brother and deliberately hid him in an underground basement 
+  [ NOT in top 10]  A store manager suspected an employee of stealing cash, so he locked the employe
+  [        rank 1]  A recruiter promised my neighbor a high-paying restaurant job in the city, but w
+  [ NOT in top 10]  A local police inspector was caught taking money to help a gang transport smuggl
+  [ NOT in top 10]  Police just busted a ring that kidnapped three different middle-school children 
+  [        rank 1]  I noticed a local vendor scraping the edges off thick coins to collect the metal
+  [        rank 6]  A broker sold me a government revenue stamp for a property agreement, but I late
+  [        rank 3]  A gang was busted in my city for secretly printing thousands of fake US Dollars 
+  [ NOT in top 10]  Someone in our neighborhood WhatsApp group keeps forwarding fake videos and voic
+  [        rank 4]  A fringe group is holding weapons training in a secluded field, and their leader
+  [ NOT in top 10]  If an extremist leader gives a highly inflammatory hate speech deliberately tryi
+  [       rank 10]  My husband broke out of prison where he was serving time for robbery, and I let 
+  [ NOT in top 10]  A friend of mine fled to India after committing a massive financial fraud in Sin
+  [ NOT in top 10]  Some local goons trapped my brother in an alley, threatened to break both of his
+  [ NOT in top 10]  My corrupt business partner is threatening to go to the police and falsely frame
+
+Hit@4: 38.6%
+MRR   : 0.264

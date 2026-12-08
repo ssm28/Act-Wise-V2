@@ -1,0 +1,41 @@
+{
+  "_comment": "STARTER TABLE written from memory of the official concordance. Verify EVERY row against the Government of India's published comparison tables (IPC-BNS, CrPC-BNSS, Evidence Act-BSA) before relying on it or demoing it. Base section numbers only; sub-sections omitted on purpose.",
+  "IPC": {
+    "34":   {"new": "BNS", "section": "3",   "topic": "common intention"},
+    "120B": {"new": "BNS", "section": "61",  "topic": "criminal conspiracy"},
+    "302":  {"new": "BNS", "section": "103", "topic": "murder"},
+    "304A": {"new": "BNS", "section": "106", "topic": "death by negligence"},
+    "304B": {"new": "BNS", "section": "80",  "topic": "dowry death"},
+    "306":  {"new": "BNS", "section": "108", "topic": "abetment of suicide"},
+    "307":  {"new": "BNS", "section": "109", "topic": "attempt to murder"},
+    "323":  {"new": "BNS", "section": "115", "topic": "voluntarily causing hurt"},
+    "354":  {"new": "BNS", "section": "74",  "topic": "assault to outrage modesty of a woman"},
+    "354A": {"new": "BNS", "section": "75",  "topic": "sexual harassment"},
+    "354D": {"new": "BNS", "section": "78",  "topic": "stalking"},
+    "376":  {"new": "BNS", "section": "64",  "topic": "punishment for rape"},
+    "379":  {"new": "BNS", "section": "303", "topic": "theft"},
+    "406":  {"new": "BNS", "section": "316", "topic": "criminal breach of trust"},
+    "420":  {"new": "BNS", "section": "318", "topic": "cheating"},
+    "498A": {"new": "BNS", "section": "85",  "topic": "cruelty by husband or relatives"},
+    "500":  {"new": "BNS", "section": "356", "topic": "defamation"},
+    "506":  {"new": "BNS", "section": "351", "topic": "criminal intimidation"},
+    "509":  {"new": "BNS", "section": "79",  "topic": "insulting modesty of a woman"}
+  },
+  "CrPC": {
+    "41":  {"new": "BNSS", "section": "35",  "topic": "arrest by police without warrant"},
+    "125": {"new": "BNSS", "section": "144", "topic": "maintenance of wife, children, parents"},
+    "154": {"new": "BNSS", "section": "173", "topic": "FIR information in cognizable cases"},
+    "156": {"new": "BNSS", "section": "175", "topic": "police power to investigate"},
+    "161": {"new": "BNSS", "section": "180", "topic": "examination of witnesses by police"},
+    "164": {"new": "BNSS", "section": "183", "topic": "recording of confessions and statements"},
+    "173": {"new": "BNSS", "section": "193", "topic": "police report after investigation"},
+    "436": {"new": "BNSS", "section": "478", "topic": "bail in bailable offences"},
+    "437": {"new": "BNSS", "section": "480", "topic": "bail in non-bailable offences"},
+    "438": {"new": "BNSS", "section": "482", "topic": "anticipatory bail"},
+    "439": {"new": "BNSS", "section": "483", "topic": "special bail powers of High Court and Sessions Court"},
+    "482": {"new": "BNSS", "section": "528", "topic": "inherent powers of High Court"}
+  },
+  "IEA": {
+    "65B": {"new": "BSA", "section": "63", "topic": "admissibility of electronic records"}
+  }
+}

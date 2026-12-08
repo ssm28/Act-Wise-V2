@@ -1,55 +1,77 @@
 # Act Wise ⚖️
 
-**Act Wise** is a Retrieval-Augmented Generation (RAG) based software application designed to provide precise and context-aware answers to legal queries regarding Indian statutes. 
+**Act Wise** is a Retrieval-Augmented Generation (RAG) legal-guidance web application designed to provide clear, citation-grounded answers to questions on Indian statutes.
 
-This project was developed as a Minimum Viable Product (MVP) to bridge the gap between complex legal texts and accessible information, focusing specifically on modern Indian law.
+Access the live Streamlit app here: https://actwise.streamlit.app/
 
-Access the Cloud webapp from here: https://actwise.streamlit.app/
+> **Disclaimer:** Act Wise provides general legal information, not legal advice.
 
 ## 🚀 Key Features
 
-* **Contextual Legal Answers:** Leverages RAG architecture to fetch highly relevant legal clauses before generating responses, ensuring high accuracy.
-* **Specialized Legal Domain:** Currently tailored to answer queries based on key Indian statutes, including:
-  * The Consumer Protection Act, 2019
-  * Bharatiya Nyaya Sanhita (BNS)
-* **Intuitive User Interface:** Designed with a clean, user-friendly interface to make querying legal text straightforward for non-experts.
+* **Hybrid Legal Retrieval + Reranking:** Combines semantic vector search (ChromaDB) with exact keyword matching and cross-encoder reranking, plus direct section/article lookup.
+* **Old-to-New Statute Concordance:** Maps legacy references (`IPC`, `CrPC`, `Indian Evidence Act`) to modern equivalents (`BNS`, `BNSS`, `BSA`) via `data/legacy_law_map.json`.
+* **Safety & Verification Guardrails:** Emergency helpline banners, out-of-scope relevance gating, and automated citation verification against retrieved texts.
+* **Multi-Turn Chat & Act Browser:** Contextual follow-up support and a sidebar statute browser.
 
 ## 🛠️ Tech Stack
 
-* **LLM:** Gemini API
-* **Embedding Model:** all-MiniLM-L6-v2
-* **Vector Database:** Chroma DB
-* **Text Processing:** Sentence Transformers
-* **Environment/Tools:** Python, VS Code, Git
+* **Frontend:** Streamlit
+* **LLM:** Provider-flexible via `config.py` (Gemini / Groq / OpenRouter / Ollama / Anthropic)
+* **Embeddings & Reranker:** Sentence-Transformers + Cross-Encoder (local, open-source)
+* **Vector & Keyword Stores:** ChromaDB + SQLite FTS5
 
-## 💻 Local Setup & Installation
+## 📂 Project Structure
 
-To run Act Wise on your local machine, follow these steps:
+```text
+├── app.py                      # Streamlit web UI
+├── config.py                   # Central configuration
+├── local_secrets.example.py    # Template for local API keys
+├── requirements.txt            # Runtime dependencies (Streamlit Cloud)
+├── requirements-dev.txt        # PDF extraction, review, and test tools
+├── src/                        # Core application modules (rag, guardrails, storage)
+├── scripts/                    # PDF extraction, QA validation, embedding CLIs
+├── data/
+│   ├── raw_pdfs/               # Source bare-act PDFs (gitignored)
+│   ├── processed/              # Clean structured JSON files
+│   ├── review/                 # Temporary Excel review sheets (gitignored)
+│   └── legacy_law_map.json     # Old-to-new section concordance
+├── chroma_db/                  # Persistent ChromaDB vector store
+└── tests/                      # Retrieval eval, calibration, and unit tests
+```
+
+## 💻 Local Setup & Run
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YourUsername/act-wise.git](https://github.com/YourUsername/act-wise.git)
+   git clone https://github.com/YourUsername/act-wise.git
    cd act-wise
+   ```
 
 2. **Create and activate a virtual environment:**
-   # Windows (VS Code terminal)
-    python -m venv venv
-    .\venv\Scripts\activate
+   ```bash
+   # Windows
+   python -m venv venv
+   .\venv\Scripts\activate
 
-   # Mac/Linux
-    python3 -m venv venv
-    source venv/bin/activate
+   # macOS / Linux
+   python3 -m venv venv
+   source venv/bin/activate
+   ```
 
 3. **Install dependencies:**
+   ```bash
    pip install -r requirements.txt
+   ```
 
-4. **Set up environment variables:**
-    Create a .env file in the root directory and add your API keys:
-     GEMINI_API_KEY=your_google_gemini_api_key_here
+4. **Configure your API key:**
+   Copy `local_secrets.example.py` to `local_secrets.py` and set `LLM_API_KEY` (never commit `local_secrets.py`).
+   On Streamlit Cloud, set `LLM_API_KEY` (and optional overrides) in **App Settings → Secrets**.
 
-5. **Run the application:**
-   python app.py
+5. **Run the app:**
+   ```bash
+   streamlit run app.py
+   ```
 
-🎓 About
-This project was developed as a final-year Master of Computer Applications (MCA) academic project. It demonstrates the practical application of Large Language Models (LLMs) and Vector databases in specialized, high-stakes domains like the legal sector.
+## 🎓 About
 
+Developed as a final-year Master of Computer Applications (MCA) academic project demonstrating RAG, hybrid retrieval, and deterministic safety guardrails in the Indian legal domain.

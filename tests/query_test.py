@@ -13,12 +13,19 @@ Usage:
 """
 
 import sys
+from pathlib import Path
 import chromadb
 from sentence_transformers import SentenceTransformer
 
-EMBEDDING_MODEL_NAME = "all-MiniLM-L6-v2"
-CHROMA_DB_PATH = "./chroma_db"
-COLLECTION_NAME = "law_sections"
+ROOT_DIR = Path(__file__).resolve().parent.parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+
+import config
+
+EMBEDDING_MODEL_NAME = config.EMBEDDING_MODEL_NAME
+CHROMA_DB_PATH = config.CHROMA_DB_PATH
+COLLECTION_NAME = config.COLLECTION_NAME
 TOP_K = 3  # how many results to show
 
 

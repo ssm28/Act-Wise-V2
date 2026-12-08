@@ -19,7 +19,9 @@ from contextlib import closing
 from datetime import datetime, timezone
 import uuid
 
-DB_PATH = os.environ.get("LAWBOT_DB_PATH", "lawbot_logs.db")
+import config
+
+DB_PATH = os.environ.get("LAWBOT_DB_PATH", config.LOG_DB_PATH)
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS interactions (
@@ -41,7 +43,9 @@ CREATE TABLE IF NOT EXISTS interactions (
 
 
 def _connect():
-    return sqlite3.connect(DB_PATH)
+    conn = sqlite3.connect(DB_PATH, timeout=10.0)
+    conn.execute("PRAGMA journal_mode=WAL;")
+    return conn
 
 
 def init_db():

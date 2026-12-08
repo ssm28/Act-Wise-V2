@@ -21,6 +21,11 @@ Metrics:
 
 import json
 import sys
+from pathlib import Path
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
 
 MAX_RANK = 10
 
@@ -56,20 +61,23 @@ def evaluate(items, retrieve_fn, k=4):
 
 
 def main():
-    from sentence_transformers import SentenceTransformer
+    from sentence_transformers import CrossEncoder, SentenceTransformer
     import chromadb
-    from ask_law_bot import (EMBEDDING_MODEL_NAME, CHROMA_DB_PATH,
-                             COLLECTION_NAME, retrieve_sections)
+    import config
+    from src.rag import (EMBEDDING_MODEL_NAME, RERANKER_MODEL_NAME, CHROMA_DB_PATH,
+                         COLLECTION_NAME, retrieve_sections)
 
-    k = int(sys.argv[1]) if len(sys.argv) > 1 else 4
-    with open("eval_set.json", "r", encoding="utf-8") as f:
+    k = int(sys.argv[1]) if len(sys.argv) > 1 else config.TOP_K
+    eval_path = Path(__file__).resolve().parent / "eval_set.json"
+    with open(eval_path, "r", encoding="utf-8") as f:
         items = json.load(f)
 
     model = SentenceTransformer(EMBEDDING_MODEL_NAME)
+    reranker = CrossEncoder(RERANKER_MODEL_NAME) if "--no-rerank" not in sys.argv else False
     collection = chromadb.PersistentClient(path=CHROMA_DB_PATH).get_or_create_collection(COLLECTION_NAME)
 
     def retrieve(q, n):
-        return retrieve_sections(q, model=model, collection=collection, top_k=n)
+        return retrieve_sections(q, model=model, collection=collection, reranker=reranker, top_k=n)
 
     result = evaluate(items, retrieve, k=k)
     skipped = len(items) - result["n"]

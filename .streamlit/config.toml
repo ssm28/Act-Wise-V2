@@ -1,0 +1,50 @@
+[theme]
+base = "light"
+baseRadius = "0.625rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+headingFont = "'IBM Plex Serif':https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600;700&display=swap"
+baseFontSize = 15
+
+[theme.light]
+primaryColor = "#14213D"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F3EC"
+textColor = "#1E293B"
+borderColor = "#E2DCD0"
+linkColor = "#9A5B0A"
+blueColor = "#1D4ED8"
+greenColor = "#15803D"
+orangeColor = "#B45309"
+redColor = "#B91C1C"
+grayColor = "#64748B"
+
+[theme.light.sidebar]
+backgroundColor = "#FBF9F4"
+secondaryBackgroundColor = "#EFEAE0"
+textColor = "#1E293B"
+borderColor = "#E2DCD0"
+primaryColor = "#14213D"
+
+[theme.dark]
+primaryColor = "#D97706"
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F1F5F9"
+borderColor = "#334155"
+linkColor = "#FBBF24"
+blueColor = "#60A5FA"
+greenColor = "#4ADE80"
+orangeColor = "#FBBF24"
+redColor = "#F87171"
+grayColor = "#94A3B8"
+
+[theme.dark.sidebar]
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F1F5F9"
+borderColor = "#334155"
+primaryColor = "#D97706"
